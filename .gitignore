@@ -12,9 +12,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-/models/
-*.onnx
-*.onnx.data
 *.safetensors
 *.pt
 *.pth

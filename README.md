@@ -23,9 +23,9 @@ The models add subtle grain to give the image a more natural look, avoiding over
 
 | Model | Size | Parameters |
 |---|---|---|
-| **Grainkyu v2** | 1.90 MB | 970,672 |
-| **Grainkyu v2 Soft** | 1.88 MB | 970,672 |
-| **Grainkyu v2 Speed** | 0.70 MB | 358,800 |
+| **[Grainkyu v2](https://github.com/delacokka/Kyu-model/releases/download/v2/Grainkyu_v2.onnx)** | 1.90 MB | 970,672 |
+| **[Grainkyu v2 Soft](https://github.com/delacokka/Kyu-model/releases/download/v2/Grainkyu_v2_soft.onnx)** | 1.88 MB | 970,672 |
+| **[Grainkyu v2 Speed](https://github.com/delacokka/Kyu-model/releases/download/v2/Grainkyu_v2_speed.onnx)** | 0.70 MB | 358,800 |
 
 | Property | Value |
 |---|---|
@@ -100,9 +100,9 @@ MIT — see [LICENSE](LICENSE).
 
 | Модель | Размер | Параметров |
 |---|---|---|
-| **Grainkyu v2** | 1.90 МБ | 970 672 |
-| **Grainkyu v2 Soft** | 1.88 МБ | 970 672 |
-| **Grainkyu v2 Speed** | 0.70 МБ | 358 800 |
+| **[Grainkyu v2](https://github.com/delacokka/Kyu-model/releases/download/v2/Grainkyu_v2.onnx)** | 1.90 МБ | 970 672 |
+| **[Grainkyu v2 Soft](https://github.com/delacokka/Kyu-model/releases/download/v2/Grainkyu_v2_soft.onnx)** | 1.88 МБ | 970 672 |
+| **[Grainkyu v2 Speed](https://github.com/delacokka/Kyu-model/releases/download/v2/Grainkyu_v2_speed.onnx)** | 0.70 МБ | 358 800 |
 
 | Характеристика | Значение |
 |---|---|
