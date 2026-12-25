@@ -1,0 +1,110 @@
+{
+  "title": "Grainkyu v1 Mac — comparison sheets",
+  "models": [
+    {
+      "label": "Grainkyu_Restore_v1_1x",
+      "file": "models/Grainkyu_Restore_v1_1x.onnx",
+      "scale": 1
+    },
+    {
+      "label": "Grainkyu_v1_Mac",
+      "file": "models/Grainkyu_v1_Mac.onnx",
+      "scale": 2
+    }
+  ],
+  "panels": [
+    {
+      "label": "Bicubic ×2",
+      "pipeline": "orig -> bicubic ×2"
+    },
+    {
+      "label": "Restore v1 1× → Bicubic ×2",
+      "pipeline": "orig -> Grainkyu_Restore_v1_1x -> bicubic ×2"
+    },
+    {
+      "label": "Grainkyu v1 Mac",
+      "pipeline": "orig -> Grainkyu_v1_Mac"
+    },
+    {
+      "label": "Restore v1 1× → Grainkyu v1 Mac",
+      "pipeline": "orig -> Grainkyu_Restore_v1_1x -> Grainkyu_v1_Mac"
+    }
+  ],
+  "sheets": [
+    {
+      "file": "examples_Mac/comparisons/compare_face.png",
+      "source": "frame_000088.png",
+      "crop": [
+        1375,
+        140,
+        320,
+        320
+      ],
+      "src_crop_file": "examples_Mac/comparisons/sources/compare_face_1x.png",
+      "panel_px": [
+        640,
+        640
+      ],
+      "sheet_px": [
+        2646,
+        822
+      ],
+      "labels": [
+        "Bicubic ×2",
+        "Restore v1 1× → Bicubic ×2",
+        "Grainkyu v1 Mac",
+        "Restore v1 1× → Grainkyu v1 Mac"
+      ]
+    },
+    {
+      "file": "examples_Mac/comparisons/compare_detail_stone.png",
+      "source": "TEST2.png",
+      "crop": [
+        1540,
+        630,
+        320,
+        320
+      ],
+      "src_crop_file": "examples_Mac/comparisons/sources/compare_detail_stone_1x.png",
+      "panel_px": [
+        640,
+        640
+      ],
+      "sheet_px": [
+        2646,
+        822
+      ],
+      "labels": [
+        "Bicubic ×2",
+        "Restore v1 1× → Bicubic ×2",
+        "Grainkyu v1 Mac",
+        "Restore v1 1× → Grainkyu v1 Mac"
+      ]
+    },
+    {
+      "file": "examples_Mac/comparisons/compare_detail_fabric.png",
+      "source": "SotS_REMUX-221-1920x1080.png",
+      "crop": [
+        170,
+        240,
+        320,
+        320
+      ],
+      "src_crop_file": "examples_Mac/comparisons/sources/compare_detail_fabric_1x.png",
+      "panel_px": [
+        640,
+        640
+      ],
+      "sheet_px": [
+        2646,
+        822
+      ],
+      "labels": [
+        "Bicubic ×2",
+        "Restore v1 1× → Bicubic ×2",
+        "Grainkyu v1 Mac",
+        "Restore v1 1× → Grainkyu v1 Mac"
+      ]
+    }
+  ]
+}
