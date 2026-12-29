@@ -74,22 +74,24 @@ NVIDIA GeForce RTX 3070 8 GB (driver 610.62), Windows 11, TensorRT 11.2.1.2, FP1
 | **Grainkyu v2** | **42.41 FPS** | — |
 | **Grainkyu v2 Soft** | **42.41 FPS** | — |
 | **Grainkyu v2 Speed** | **73.63 FPS** | — |
-| **Grainkyu_Restore_v1_1x** | — | — |
-| **Grainkyu_v1_Mac** | — | — |
-| **Restore+Grainkyu_v1_Mac** | — | — |
+| **Grainkyu_Restore_v1_1x** | — | **305.6 FPS / 3.28 ms** |
+| **Grainkyu_v1_Mac** | — | **97.3 FPS / 10.30 ms** |
+| **Restore+Grainkyu_v1_Mac** | — | **88.5 FPS / 11.32 ms** |
 
 #### Inference only
 
 Full-frame model inference, excluding video encoding.
 
-| Model | RTX 3070 | M5 |
-|---|---|---|
-| Grainkyu v2 | 42.41 FPS / 23.6 ms | 12.2 FPS / 81.75 ms |
-| Grainkyu v2 Soft | 42.41 FPS / 23.6 ms | 12.2 FPS / 81.75 ms |
-| Grainkyu v2 Speed | 92.60 FPS / 10.8 ms | 24.1 FPS / 41.53 ms |
-| Grainkyu_Restore_v1_1x | 1261 FPS / 0.79 ms | 552 FPS / 1.81 ms |
-| Grainkyu_v1_Mac | 248 FPS / 4.03 ms | 92.8 FPS / 10.78 ms |
-| Restore+Grainkyu_v1_Mac | 222 FPS / 4.50 ms | 73.5 FPS / 13.61 ms |
+| Model | Input → output | RTX 3070 | M5 |
+|---|---|---|---|
+| Grainkyu v2 | 1080p → 4K | 42.41 FPS / 23.6 ms | 15.5 FPS / 64.54 ms |
+| Grainkyu v2 Soft | 1080p → 4K | 42.41 FPS / 23.6 ms | 15.5 FPS / 64.54 ms |
+| Grainkyu v2 Speed | 1080p → 4K | 92.60 FPS / 10.8 ms | 36.0 FPS / 27.76 ms |
+| Grainkyu_Restore_v1_1x | 1080p → 1080p | 1261 FPS / 0.79 ms | 1050 FPS / 0.95 ms |
+| Grainkyu_v1_Mac | 1080p → 4K | 248 FPS / 4.03 ms | 145.2 FPS / 6.89 ms |
+| Restore+Grainkyu_v1_Mac | 1080p → 4K | 222 FPS / 4.50 ms | — |
+
+M5 measurements were made with [Kyu-CoreML-ANE](https://github.com/delacokka/Kyu-CoreML-ANE).
 
 ### License
 
@@ -164,22 +166,24 @@ NVIDIA GeForce RTX 3070 8 ГБ (драйвер 610.62), Windows 11, TensorRT 11.
 | **Grainkyu v2** | **42.41 FPS** | — |
 | **Grainkyu v2 Soft** | **42.41 FPS** | — |
 | **Grainkyu v2 Speed** | **73.63 FPS** | — |
-| **Grainkyu_Restore_v1_1x** | — | — |
-| **Grainkyu_v1_Mac** | — | — |
-| **Restore+Grainkyu_v1_Mac** | — | — |
+| **Grainkyu_Restore_v1_1x** | — | **305.6 FPS / 3.28 мс** |
+| **Grainkyu_v1_Mac** | — | **97.3 FPS / 10.30 мс** |
+| **Restore+Grainkyu_v1_Mac** | — | **88.5 FPS / 11.32 мс** |
 
 #### Только инференс
 
 Время работы модели на полном кадре, без кодирования видео.
 
-| Модель | RTX 3070 | M5 |
-|---|---|---|
-| Grainkyu v2 | 42.41 FPS / 23.6 мс | 12.2 FPS / 81.75 мс |
-| Grainkyu v2 Soft | 42.41 FPS / 23.6 мс | 12.2 FPS / 81.75 мс |
-| Grainkyu v2 Speed | 92.60 FPS / 10.8 мс | 24.1 FPS / 41.53 мс |
-| Grainkyu_Restore_v1_1x | 1261 FPS / 0.79 мс | 552 FPS / 1.81 мс |
-| Grainkyu_v1_Mac | 248 FPS / 4.03 мс | 92.8 FPS / 10.78 мс |
-| Restore+Grainkyu_v1_Mac | 222 FPS / 4.50 мс | 73.5 FPS / 13.61 мс |
+| Модель | Вход → выход | RTX 3070 | M5 |
+|---|---|---|---|
+| Grainkyu v2 | 1080p → 4K | 42.41 FPS / 23.6 мс | 15.5 FPS / 64.54 мс |
+| Grainkyu v2 Soft | 1080p → 4K | 42.41 FPS / 23.6 мс | 15.5 FPS / 64.54 мс |
+| Grainkyu v2 Speed | 1080p → 4K | 92.60 FPS / 10.8 мс | 36.0 FPS / 27.76 мс |
+| Grainkyu_Restore_v1_1x | 1080p → 1080p | 1261 FPS / 0.79 мс | 1050 FPS / 0.95 мс |
+| Grainkyu_v1_Mac | 1080p → 4K | 248 FPS / 4.03 мс | 145.2 FPS / 6.89 мс |
+| Restore+Grainkyu_v1_Mac | 1080p → 4K | 222 FPS / 4.50 мс | — |
+
+Замеры на M5 выполнены с помощью [Kyu-CoreML-ANE](https://github.com/delacokka/Kyu-CoreML-ANE).
 
 ### Лицензия
 
